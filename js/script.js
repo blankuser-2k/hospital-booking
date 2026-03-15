@@ -24,7 +24,8 @@ function generateToken() {
 
 // Page specific scripts
 document.addEventListener('DOMContentLoaded', function() {
-    const page = window.location.pathname.split('/').pop();
+    let page = window.location.pathname.split('/').pop();
+    if (page === '') page = 'index.html';
 
     if (page === 'index.html') {
         const continueBtn = document.getElementById('continueBtn');
