@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Hospital OP Queue Management System</h1>
+    </header>
+    <main>
+        <div class="container">
+            <h2 id="welcomeMsg">Welcome</h2>
+            <div class="dashboard-info">
+                <p><strong>Your Token Number:</strong> <span id="tokenNumber"></span></p>
+                <p><strong>Current Token:</strong> <span id="currentToken"></span></p>
+                <p><strong>Waiting Patients:</strong> <span id="waitingPatients"></span></p>
+                <p><strong>Estimated Wait Time:</strong> <span id="waitTime"></span></p>
+            </div>
+            <button id="viewQueueBtn" class="btn btn-green">View Queue</button>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
